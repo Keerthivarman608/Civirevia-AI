@@ -1,0 +1,10 @@
+[
+ ["W-041","Water Supply","The pipe near the school gate has a water leak.","W07","Lotus School Gate A","PIPE-W07-014","2026-12-14T08:30","2026-12-15T16:00"],
+ ["W-058","Water Supply","School gate pakkathula pipe leak aagudhu.","W12","Lotus School Gate A","PIPE-W12-002","2026-12-16T08:20",null],
+ ["E-009","Electricity","Streetlamp outside the school is dark.","W07","Lotus School Gate A","LAMP-W07-501","2026-12-15T19:10",null],
+ ["S-024","Sanitation","Garbage bags are piling up beside the bin.","W03","Jade Park","BIN-W03-006","2026-12-16T10:20",null],
+ ["P-012","Police","Bicycle theft reported at the market.","W09","Maple Stand","","2026-12-12T13:00","2026-12-14T16:35"],
+ ["H-034","Health","Several residents are sick after a meal.","W02","Cedar Stop","","2026-12-16T07:20",null],
+ ["R-015","Roads","The road is blocked by broken asphalt.","W05","Reed Square","RD-W05-009","2026-12-14T11:00",null],
+ ["E-011","Electricity","There is an exposed live wire at the transformer.","W06","Amber Court","TX-W06-001","2026-12-16T11:30",null]
+]

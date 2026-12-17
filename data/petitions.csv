@@ -1,0 +1,361 @@
+case_id,followup,split,reported,closed,ward,landmark,asset,language,text,topic,department,priority,answer,outcome
+C-0001,0,train,2026-08-01T08:40,,W01,Lotus Gate,AS-177,ta,இங்கு குழாய் கசிவு உள்ளது. உடனடி ஆபத்து உள்ளது.,pipe leak,Water Supply,Critical,,New case
+C-0001,1,train,2026-08-04T09:40,,W01,,,en,Residents confirm the pipeline has a leak. Multiple families are affected.,pipe leak,Water Supply,High,,Open repeat
+C-0002,0,train,2026-08-01T13:01,,W01,Amber Court,AS-260,en,Could you investigate why the water supply has stopped? Someone is injured.,water supply,Water Supply,Critical,,New case
+C-0002,1,train,2026-08-09T14:01,,W01,,,tanglish,Indha area la thanni supply ninnu pochu.,water supply,Water Supply,Normal,,Open repeat
+C-0003,0,train,2026-08-01T18:17,,W01,Pine Steps,AS-343,en,We have noticed the taps only give a trickle.,water supply,Water Supply,Normal,,New case
+C-0003,1,train,2026-08-05T19:17,,W01,,,en,Could you check why the flow from the faucet is low?,water supply,Water Supply,Normal,,Open repeat
+C-0004,0,validation,2026-08-01T23:14,,W01,Cedar Stop,AS-426,en,An inspection is needed because the fountain is seeping at its base. Multiple families are affected.,pipe leak,Water Supply,High,,New case
+C-0004,1,validation,2026-08-06T00:14,,W01,,,tanglish,Pakkathula kuzhai leak aaguthu.,pipe leak,Water Supply,Normal,,Open repeat
+C-0005,0,test,2026-08-02T04:47,,W01,Willow Hall,AS-509,tanglish,Enga side la thanni pipe leak aagudhu.,pipe leak,Water Supply,Normal,,New case
+C-0005,1,test,2026-08-05T05:47,,W01,,,en,This morning the pipeline has a leak. Please investigate. Multiple families are affected.,pipe leak,Water Supply,High,,Open repeat
+C-0006,0,train,2026-08-02T09:43,2026-08-04T09:43,W01,Orchid Plaza,AS-592,ta,இங்கு குடிநீர் வரவில்லை. இரண்டு நாட்களாக தொடர்கிறது.,water supply,Water Supply,High,,New case
+C-0006,1,train,2026-08-10T10:43,,W01,Orchid Plaza,AS-592,en,Residents confirm the water is missing from the mains.,water supply,Water Supply,Normal,Never stopped,Suspected unresolved
+C-0007,0,train,2026-08-02T14:34,2026-08-04T14:34,W01,Reed Square,AS-675,en,Could you investigate why the flow from the faucet is low?,water supply,Water Supply,Normal,,New case
+C-0007,1,train,2026-08-05T15:34,,W01,Reed Square,AS-675,tanglish,Indha area la thanni pressure kammi. Rendu naal aachu.,water supply,Water Supply,High,Never stopped,Suspected unresolved
+C-0008,0,train,2026-08-02T19:37,2026-08-04T19:37,W01,Sky Arch,AS-758,en,We have noticed the public tap leaks all day. Multiple families are affected.,pipe leak,Water Supply,High,,New case
+C-0008,1,train,2026-08-08T20:37,,W01,Sky Arch,AS-758,en,Could you check why the water leaks from the valve?,pipe leak,Water Supply,Normal,Never stopped,Suspected unresolved
+C-0009,0,validation,2026-08-03T00:02,2026-08-05T00:02,W01,Jade Park,AS-841,en,An inspection is needed because the pipeline has a leak.,pipe leak,Water Supply,Normal,,New case
+C-0009,1,validation,2026-08-06T01:02,,W01,Jade Park,AS-841,en,A local report says the water is dripping from a pipe. Someone is injured.,pipe leak,Water Supply,Critical,Never stopped,Suspected unresolved
+C-0010,0,test,2026-08-03T05:05,2026-08-05T05:05,W01,Blue Bell,AS-924,en,At this spot nothing comes out of the tap.,water supply,Water Supply,Normal,,New case
+C-0010,1,test,2026-08-07T06:05,,W01,Blue Bell,AS-924,en,This morning the water is missing from the mains. Please investigate. Someone is injured.,water supply,Water Supply,Critical,Never stopped,Suspected unresolved
+C-0011,0,train,2026-08-03T10:14,2026-08-05T10:14,W01,Maple Stand,AS-016,ta,இங்கு குடிநீர் அழுத்தம் குறைவு.,water supply,Water Supply,Normal,,New case
+C-0011,1,train,2026-08-10T11:14,,W01,Maple Stand,AS-016,en,Residents confirm the water pressure keeps dropping. Someone is injured.,water supply,Water Supply,Critical,"Stopped, then returned",Possible recurrence
+C-0012,0,train,2026-08-03T15:38,2026-08-05T15:38,W01,Green Circle,AS-099,en,Could you investigate why the water leaks from the valve?,pipe leak,Water Supply,Normal,,New case
+C-0012,1,train,2026-08-06T16:38,,W01,Green Circle,AS-099,tanglish,Indha area la kuzhai leak aaguthu. Ippo immediate danger irukku.,pipe leak,Water Supply,Critical,"Stopped, then returned",Possible recurrence
+C-0013,0,train,2026-08-03T20:35,2026-08-05T20:35,W02,Lotus Gate,AS-182,en,We have noticed the water is dripping from a pipe.,pipe leak,Water Supply,Normal,,New case
+C-0013,1,train,2026-08-07T21:35,,W02,Lotus Gate,AS-182,en,Could you check why the ruptured main is spraying water?,pipe leak,Water Supply,Normal,"Stopped, then returned",Possible recurrence
+C-0014,0,validation,2026-08-04T01:45,2026-08-06T01:45,W02,Amber Court,AS-265,en,An inspection is needed because the water is missing from the mains. Multiple families are affected.,water supply,Water Supply,High,,New case
+C-0014,1,validation,2026-08-12T02:45,,W02,Amber Court,AS-265,en,A local report says the taps have run dry. Multiple families are affected.,water supply,Water Supply,High,"Stopped, then returned",Possible recurrence
+C-0015,0,test,2026-08-04T06:44,2026-08-06T06:44,W02,Pine Steps,AS-348,en,At this spot tap pressure is weak.,water supply,Water Supply,Normal,,New case
+C-0015,1,test,2026-08-11T07:44,,W02,Pine Steps,AS-348,ta,இங்கே குடிநீர் அழுத்தம் குறைவு.,water supply,Water Supply,Normal,"Stopped, then returned",Possible recurrence
+C-0016,0,train,2026-08-04T11:26,2026-08-06T11:26,W02,Cedar Stop,AS-431,ta,இங்கு குடிநீர் குழாய் கசிகிறது. இரண்டு நாட்களாக தொடர்கிறது.,pipe leak,Water Supply,High,,New case
+C-0016,1,train,2026-08-08T12:26,,W02,Cedar Stop,,en,Residents confirm the fountain is seeping at its base. Multiple families are affected.,pipe leak,Water Supply,High,Unsure,Uncertain
+C-0017,0,train,2026-08-04T16:28,2026-08-06T16:28,W02,Willow Hall,AS-514,en,Could you investigate why the ruptured main is spraying water?,pipe leak,Water Supply,Normal,,New case
+C-0017,1,train,2026-08-11T17:28,,W02,Willow Hall,,tanglish,Indha area la thanni pipe leak aagudhu.,pipe leak,Water Supply,Normal,Unsure,Uncertain
+C-0018,0,train,2026-08-04T21:17,2026-08-06T21:17,W02,Orchid Plaza,AS-597,en,We have noticed the taps have run dry. Someone is injured.,water supply,Water Supply,Critical,,New case
+C-0018,1,train,2026-08-07T22:17,,W02,Orchid Plaza,,en,Could you check why the water supply has stopped? Multiple families are affected.,water supply,Water Supply,High,Unsure,Uncertain
+C-0019,0,validation,2026-08-05T02:48,2026-08-07T02:48,W02,Reed Square,AS-680,ta,அருகில் குடிநீர் அழுத்தம் குறைவு. உடனடி ஆபத்து உள்ளது.,water supply,Water Supply,Critical,,New case
+C-0019,1,validation,2026-08-09T03:48,,W02,Reed Square,,en,A local report says the taps only give a trickle.,water supply,Water Supply,Normal,Unsure,Uncertain
+C-0020,0,test,2026-08-05T07:44,2026-08-07T07:44,W02,Sky Arch,AS-763,en,At this spot the pipe joint is dripping.,pipe leak,Water Supply,Normal,,New case
+C-0020,1,test,2026-08-11T08:44,,W02,Sky Arch,,en,This morning the fountain is seeping at its base. Please investigate.,pipe leak,Water Supply,Normal,Unsure,Uncertain
+C-0021,0,train,2026-08-05T12:21,,W02,Jade Park,AS-846,en,Our neighbours say the sidewalk is uneven. There is an immediate injury risk.,footpath,Roads,Critical,,New case
+C-0021,1,train,2026-08-10T13:21,,W02,Jade Park,AS-846,en,Residents confirm the pavement slabs are loose.,footpath,Roads,Normal,,Open repeat
+C-0022,0,train,2026-08-05T17:09,,W02,Blue Bell,AS-929,tanglish,Indha area la saalai crack aagiduchu.,road damage,Roads,Normal,,New case
+C-0022,1,train,2026-08-09T18:09,,W02,Blue Bell,AS-929,en,I found that the tarmac is coming apart.,road damage,Roads,Normal,,Open repeat
+C-0023,0,train,2026-08-05T22:48,,W02,Maple Stand,AS-021,en,We have noticed the carriageway has a sunken edge. The road is impassable.,road damage,Roads,High,,New case
+C-0023,1,train,2026-08-10T23:48,,W02,Maple Stand,AS-021,ta,எங்கள் பகுதியில் சாலை ஓரம் உடைந்துள்ளது.,road damage,Roads,Normal,,Open repeat
+C-0024,0,validation,2026-08-06T03:06,,W02,Green Circle,AS-104,tanglish,Pakkathula road la pallam irukku.,road damage,Roads,Normal,,New case
+C-0024,1,validation,2026-08-09T04:06,,W02,Green Circle,AS-104,en,A local report says the road has deep potholes. The road is impassable.,road damage,Roads,High,,Open repeat
+C-0025,0,test,2026-08-06T08:24,,W03,Lotus Gate,AS-187,en,At this spot the sidewalk is uneven. The road is impassable.,footpath,Roads,High,,New case
+C-0025,1,test,2026-08-09T09:24,,W03,Lotus Gate,AS-187,en,This morning the pavement slabs are loose. Please investigate.,footpath,Roads,Normal,,Open repeat
+C-0026,0,train,2026-08-06T13:22,2026-08-08T13:22,W03,Amber Court,AS-270,en,Our neighbours say the tarmac is coming apart.,road damage,Roads,Normal,,New case
+C-0026,1,train,2026-08-11T14:22,,W03,Amber Court,AS-270,en,Residents confirm the road has a long crack. The road is impassable.,road damage,Roads,High,Never stopped,Suspected unresolved
+C-0027,0,train,2026-08-06T18:38,2026-08-08T18:38,W03,Pine Steps,AS-353,tanglish,Indha area la saalai odanju pochu. Rendu naal aachu.,road damage,Roads,High,,New case
+C-0027,1,train,2026-08-11T19:38,,W03,Pine Steps,AS-353,en,I found that the edge of the road is eroding.,road damage,Roads,Normal,Never stopped,Suspected unresolved
+C-0028,0,train,2026-08-06T23:51,2026-08-08T23:51,W03,Cedar Stop,AS-436,en,We have noticed the road has deep potholes.,road damage,Roads,Normal,,New case
+C-0028,1,train,2026-08-10T00:51,,W03,Cedar Stop,AS-436,ta,எங்கள் பகுதியில் சாலை பள்ளம் பெரிதாக உள்ளது. உடனடி ஆபத்து உள்ளது.,road damage,Roads,Critical,Never stopped,Suspected unresolved
+C-0029,0,validation,2026-08-07T04:46,2026-08-09T04:46,W03,Willow Hall,AS-519,en,An inspection is needed because the pavement slabs are loose.,footpath,Roads,Normal,,New case
+C-0029,1,validation,2026-08-13T05:46,,W03,Willow Hall,AS-519,en,A local report says the walkway has missing bricks. There is an immediate injury risk.,footpath,Roads,Critical,Never stopped,Suspected unresolved
+C-0030,0,test,2026-08-07T09:34,2026-08-09T09:34,W03,Orchid Plaza,AS-602,en,At this spot the tarmac is coming apart.,road damage,Roads,Normal,,New case
+C-0030,1,test,2026-08-10T10:34,,W03,Orchid Plaza,AS-602,en,This morning the road has a long crack. Please investigate.,road damage,Roads,Normal,Never stopped,Suspected unresolved
+C-0031,0,train,2026-08-07T14:24,2026-08-09T14:24,W03,Reed Square,AS-685,en,Our neighbours say the edge of the road is eroding.,road damage,Roads,Normal,,New case
+C-0031,1,train,2026-08-10T15:24,,W03,Reed Square,,en,Residents confirm the broken asphalt blocks one lane. There is an immediate injury risk.,road damage,Roads,Critical,"Stopped, then returned",Possible recurrence
+C-0032,0,train,2026-08-07T19:35,2026-08-09T19:35,W03,Sky Arch,AS-768,tanglish,Indha area la road la pallam irukku.,road damage,Roads,Normal,,New case
+C-0032,1,train,2026-08-12T20:35,,W03,Sky Arch,,en,I found that the street surface is sinking.,road damage,Roads,Normal,"Stopped, then returned",Possible recurrence
+C-0033,0,train,2026-08-08T00:53,2026-08-10T00:53,W03,Jade Park,AS-851,en,We have noticed the walkway has missing bricks. The road is impassable.,footpath,Roads,High,,New case
+C-0033,1,train,2026-08-16T01:53,,W03,Jade Park,,ta,எங்கள் பகுதியில் நடைபாதை சேதம் அடைந்துள்ளது. இரண்டு நாட்களாக தொடர்கிறது.,footpath,Roads,High,"Stopped, then returned",Possible recurrence
+C-0034,0,validation,2026-08-08T05:39,2026-08-10T05:39,W03,Blue Bell,AS-934,en,An inspection is needed because the road has a long crack.,road damage,Roads,Normal,,New case
+C-0034,1,validation,2026-08-13T06:39,,W03,Blue Bell,,ta,அருகில் சாலை விரிசல் உள்ளது.,road damage,Roads,Normal,"Stopped, then returned",Possible recurrence
+C-0035,0,test,2026-08-08T10:36,2026-08-10T10:36,W03,Maple Stand,AS-026,ta,இங்கே சாலை ஓரம் உடைந்துள்ளது. உடனடி ஆபத்து உள்ளது.,road damage,Roads,Critical,,New case
+C-0035,1,test,2026-08-12T11:36,,W03,Maple Stand,,en,This morning the broken asphalt blocks one lane. Please investigate. The road is impassable.,road damage,Roads,High,"Stopped, then returned",Possible recurrence
+C-0036,0,train,2026-08-08T15:45,2026-08-10T15:45,W03,Green Circle,AS-109,en,Our neighbours say the street surface is sinking.,road damage,Roads,Normal,,New case
+C-0036,1,train,2026-08-11T16:45,,W03,Green Circle,AS-109,en,Residents confirm the large pothole is forming.,road damage,Roads,Normal,Unsure,Uncertain
+C-0037,0,train,2026-08-08T20:02,2026-08-10T20:02,W04,Lotus Gate,AS-192,tanglish,Indha area la footpath romba mosam. Ippo immediate danger irukku.,footpath,Roads,Critical,,New case
+C-0037,1,train,2026-08-16T21:02,,W04,Lotus Gate,AS-192,en,I found that the sidewalk is uneven. The road is impassable.,footpath,Roads,High,Unsure,Uncertain
+C-0038,0,train,2026-08-09T01:14,2026-08-11T01:14,W04,Amber Court,AS-275,en,We have noticed the asphalt is splitting. There is an immediate injury risk.,road damage,Roads,Critical,,New case
+C-0038,1,train,2026-08-14T02:14,,W04,Amber Court,AS-275,ta,எங்கள் பகுதியில் சாலை விரிசல் உள்ளது.,road damage,Roads,Normal,Unsure,Uncertain
+C-0039,0,validation,2026-08-09T06:05,2026-08-11T06:05,W04,Pine Steps,AS-358,en,An inspection is needed because the broken asphalt blocks one lane.,road damage,Roads,Normal,,New case
+C-0039,1,validation,2026-08-13T07:05,,W04,Pine Steps,AS-358,en,A local report says the carriageway has a sunken edge.,road damage,Roads,Normal,Unsure,Uncertain
+C-0040,0,test,2026-08-09T11:55,2026-08-11T11:55,W04,Cedar Stop,AS-441,en,At this spot the street surface is sinking. The road is impassable.,road damage,Roads,High,,New case
+C-0040,1,test,2026-08-12T12:55,,W04,Cedar Stop,AS-441,tanglish,Enga side la road la pallam irukku.,road damage,Roads,Normal,Unsure,Uncertain
+C-0041,0,train,2026-08-09T16:24,,W04,Willow Hall,AS-524,en,Our neighbours say the loose wire crosses the lane.,wiring,Electricity,Normal,,New case
+C-0041,1,train,2026-08-14T17:24,,W04,Willow Hall,AS-524,tanglish,Inga minsaara wire keela irukku.,wiring,Electricity,Normal,,Open repeat
+C-0042,0,train,2026-08-09T21:29,,W04,Orchid Plaza,AS-607,en,Could you investigate why the wiring box is damaged? This has continued for three days.,wiring,Electricity,High,,New case
+C-0042,1,train,2026-08-17T22:29,,W04,Orchid Plaza,AS-607,en,I found that the transformer is humming loudly.,wiring,Electricity,Normal,,Open repeat
+C-0043,0,train,2026-08-10T02:53,,W04,Reed Square,AS-690,ta,எங்கள் பகுதியில் தெருவிளக்கு எரியவில்லை.,streetlight,Electricity,Normal,,New case
+C-0043,1,train,2026-08-15T03:53,,W04,Reed Square,AS-690,en,Could you check why the streetlamp is dark? This has continued for three days.,streetlight,Electricity,High,,Open repeat
+C-0044,0,validation,2026-08-10T07:10,,W04,Sky Arch,AS-773,en,An inspection is needed because the electricity supply keeps failing. This has continued for three days.,power outage,Electricity,High,,New case
+C-0044,1,validation,2026-08-15T08:10,,W04,Sky Arch,AS-773,en,A local report says the blackout affects our lane.,power outage,Electricity,Normal,,Open repeat
+C-0045,0,test,2026-08-10T12:22,,W04,Jade Park,AS-856,en,At this spot the loose wire crosses the lane.,wiring,Electricity,Normal,,New case
+C-0045,1,test,2026-08-14T13:22,,W04,Jade Park,AS-856,en,This morning the electric pole has a dangling cable. Please investigate. A live wire is exposed.,wiring,Electricity,Critical,,Open repeat
+C-0046,0,train,2026-08-10T17:42,2026-08-12T17:42,W04,Blue Bell,AS-939,en,Our neighbours say the transformer is humming loudly. This has continued for three days.,wiring,Electricity,High,,New case
+C-0046,1,train,2026-08-15T18:42,,W04,Blue Bell,,tanglish,Inga transformer satham varudhu.,wiring,Electricity,Normal,Never stopped,Suspected unresolved
+C-0047,0,train,2026-08-10T22:44,2026-08-12T22:44,W04,Maple Stand,AS-031,en,Could you investigate why the streetlamp is dark?,streetlight,Electricity,Normal,,New case
+C-0047,1,train,2026-08-18T23:44,,W04,Maple Stand,,en,I found that the streetlight will not switch on. A live wire is exposed.,streetlight,Electricity,Critical,Never stopped,Suspected unresolved
+C-0048,0,train,2026-08-11T03:41,2026-08-13T03:41,W04,Green Circle,AS-114,ta,எங்கள் பகுதியில் மின்தடை ஏற்பட்டுள்ளது.,power outage,Electricity,Normal,,New case
+C-0048,1,train,2026-08-14T04:41,,W04,Green Circle,,en,Could you check why the current switches off repeatedly? A live wire is exposed.,power outage,Electricity,Critical,Never stopped,Suspected unresolved
+C-0049,0,validation,2026-08-11T08:38,2026-08-13T08:38,W05,Lotus Gate,AS-197,en,An inspection is needed because the electric pole has a dangling cable.,wiring,Electricity,Normal,,New case
+C-0049,1,validation,2026-08-19T09:38,,W05,Lotus Gate,,en,A local report says the electric cable hangs too low.,wiring,Electricity,Normal,Never stopped,Suspected unresolved
+C-0050,0,test,2026-08-11T13:10,2026-08-13T13:10,W05,Amber Court,AS-280,en,At this spot the transformer is humming loudly. This has continued for three days.,wiring,Electricity,High,,New case
+C-0050,1,test,2026-08-18T14:10,,W05,Amber Court,,ta,இங்கே மின்கம்பி சேதம் அடைந்துள்ளது. இரண்டு நாட்களாக தொடர்கிறது.,wiring,Electricity,High,Never stopped,Suspected unresolved
+C-0051,0,train,2026-08-11T18:46,2026-08-13T18:46,W05,Pine Steps,AS-363,en,Our neighbours say the streetlight will not switch on.,streetlight,Electricity,Normal,,New case
+C-0051,1,train,2026-08-15T19:46,,W05,Pine Steps,AS-363,tanglish,Inga theruvilakku velai seiyala.,streetlight,Electricity,Normal,"Stopped, then returned",Possible recurrence
+C-0052,0,train,2026-08-11T23:10,2026-08-13T23:10,W05,Cedar Stop,AS-446,en,Could you investigate why the current switches off repeatedly? This has continued for three days.,power outage,Electricity,High,,New case
+C-0052,1,train,2026-08-18T00:10,,W05,Cedar Stop,AS-446,en,I found that the power cut affects the block. This has continued for three days.,power outage,Electricity,High,"Stopped, then returned",Possible recurrence
+C-0053,0,train,2026-08-12T04:24,2026-08-14T04:24,W05,Willow Hall,AS-529,ta,எங்கள் பகுதியில் மின்கம்பி தாழ்வாக உள்ளது.,wiring,Electricity,Normal,,New case
+C-0053,1,train,2026-08-17T05:24,,W05,Willow Hall,AS-529,en,Could you check why the power line is sagging?,wiring,Electricity,Normal,"Stopped, then returned",Possible recurrence
+C-0054,0,validation,2026-08-12T09:40,2026-08-14T09:40,W05,Orchid Plaza,AS-612,ta,அருகில் மின்கம்பி சேதம் அடைந்துள்ளது. உடனடி ஆபத்து உள்ளது.,wiring,Electricity,Critical,,New case
+C-0054,1,validation,2026-08-20T10:40,,W05,Orchid Plaza,AS-612,en,A local report says the cable is loose at the transformer. This has continued for three days.,wiring,Electricity,High,"Stopped, then returned",Possible recurrence
+C-0055,0,test,2026-08-12T14:35,2026-08-14T14:35,W05,Reed Square,AS-695,en,At this spot the streetlight will not switch on. A live wire is exposed.,streetlight,Electricity,Critical,,New case
+C-0055,1,test,2026-08-16T15:35,,W05,Reed Square,AS-695,en,This morning the lamp flickers at night. Please investigate.,streetlight,Electricity,Normal,"Stopped, then returned",Possible recurrence
+C-0056,0,train,2026-08-12T19:43,2026-08-14T19:43,W05,Sky Arch,AS-778,en,Our neighbours say the power cut affects the block. A live wire is exposed.,power outage,Electricity,Critical,,New case
+C-0056,1,train,2026-08-17T20:43,,W05,Sky Arch,AS-778,tanglish,Inga minsaram adikadi poguthu. Rendu naal aachu.,power outage,Electricity,High,Unsure,Uncertain
+C-0057,0,train,2026-08-13T00:53,2026-08-15T00:53,W05,Jade Park,AS-861,en,Could you investigate why the power line is sagging? A live wire is exposed.,wiring,Electricity,Critical,,New case
+C-0057,1,train,2026-08-16T01:53,,W05,Jade Park,AS-861,en,I found that the loose wire crosses the lane.,wiring,Electricity,Normal,Unsure,Uncertain
+C-0058,0,train,2026-08-13T05:14,2026-08-15T05:14,W05,Blue Bell,AS-944,ta,எங்கள் பகுதியில் மின்கம்பி சேதம் அடைந்துள்ளது.,wiring,Electricity,Normal,,New case
+C-0058,1,train,2026-08-16T06:14,,W05,Blue Bell,AS-944,en,Could you check why the wiring box is damaged?,wiring,Electricity,Normal,Unsure,Uncertain
+C-0059,0,validation,2026-08-13T10:51,2026-08-15T10:51,W05,Maple Stand,AS-036,en,An inspection is needed because the lamp flickers at night. This has continued for three days.,streetlight,Electricity,High,,New case
+C-0059,1,validation,2026-08-18T11:51,,W05,Maple Stand,AS-036,tanglish,Pakkathula theruvilakku velai seiyala.,streetlight,Electricity,Normal,Unsure,Uncertain
+C-0060,0,test,2026-08-13T15:25,2026-08-15T15:25,W05,Green Circle,AS-119,tanglish,Enga side la minsaram adikadi poguthu.,power outage,Electricity,Normal,,New case
+C-0060,1,test,2026-08-18T16:25,,W05,Green Circle,AS-119,en,This morning the electricity supply keeps failing. Please investigate. This has continued for three days.,power outage,Electricity,High,Unsure,Uncertain
+C-0061,0,train,2026-08-13T20:04,,W06,Lotus Gate,AS-202,tanglish,Inga sakkadai block aachu. Rendu naal aachu.,sewage overflow,Sanitation,High,,New case
+C-0061,1,train,2026-08-17T21:04,,W06,Lotus Gate,,en,Residents confirm the sewer has a blockage.,sewage overflow,Sanitation,Normal,,Open repeat
+C-0062,0,train,2026-08-14T01:36,,W06,Amber Court,AS-285,en,Could you investigate why garbage collection was missed?,garbage,Sanitation,Normal,,New case
+C-0062,1,train,2026-08-22T02:36,,W06,Amber Court,,ta,இன்று குப்பை அகற்றப்படவில்லை. இரண்டு நாட்களாக தொடர்கிறது.,garbage,Sanitation,High,,Open repeat
+C-0063,0,train,2026-08-14T06:20,,W06,Pine Steps,AS-368,en,We have noticed sewage is pooling. The situation is rapidly worsening.,sewage overflow,Sanitation,High,,New case
+C-0063,1,train,2026-08-18T07:20,,W06,Pine Steps,,en,Could you check why wastewater backs up outside?,sewage overflow,Sanitation,Normal,,Open repeat
+C-0064,0,validation,2026-08-14T11:41,,W06,Cedar Stop,AS-451,en,An inspection is needed because the trash is scattered outside.,garbage,Sanitation,Normal,,New case
+C-0064,1,validation,2026-08-20T12:41,,W06,Cedar Stop,,en,A local report says the garbage bags cover the corner. The rubbish is on fire.,garbage,Sanitation,Critical,,Open repeat
+C-0065,0,test,2026-08-14T16:25,,W06,Willow Hall,AS-534,en,At this spot the manhole is backing up.,sewage overflow,Sanitation,Normal,,New case
+C-0065,1,test,2026-08-22T17:25,,W06,Willow Hall,,en,This morning the sewer has a blockage. Please investigate. The rubbish is on fire.,sewage overflow,Sanitation,Critical,,Open repeat
+C-0066,0,train,2026-08-14T21:29,2026-08-16T21:29,W06,Orchid Plaza,AS-617,tanglish,Inga kuppai edukala.,garbage,Sanitation,Normal,,New case
+C-0066,1,train,2026-08-18T22:29,,W06,Orchid Plaza,AS-617,en,Residents confirm rubbish remains uncollected. The rubbish is on fire.,garbage,Sanitation,Critical,Never stopped,Suspected unresolved
+C-0067,0,train,2026-08-15T02:16,2026-08-17T02:16,W06,Reed Square,AS-700,en,Could you investigate why wastewater backs up outside?,sewage overflow,Sanitation,Normal,,New case
+C-0067,1,train,2026-08-19T03:16,,W06,Reed Square,AS-700,ta,இன்று கழிவுநீர் தேங்கியுள்ளது. உடனடி ஆபத்து உள்ளது.,sewage overflow,Sanitation,Critical,Never stopped,Suspected unresolved
+C-0068,0,train,2026-08-15T07:15,2026-08-17T07:15,W06,Sky Arch,AS-783,en,We have noticed the garbage bags cover the corner.,garbage,Sanitation,Normal,,New case
+C-0068,1,train,2026-08-23T08:15,,W06,Sky Arch,AS-783,en,Could you check why waste has been dumped?,garbage,Sanitation,Normal,Never stopped,Suspected unresolved
+C-0069,0,validation,2026-08-15T12:35,2026-08-17T12:35,W06,Jade Park,AS-866,en,An inspection is needed because the sewer has a blockage. The situation is rapidly worsening.,sewage overflow,Sanitation,High,,New case
+C-0069,1,validation,2026-08-22T13:35,,W06,Jade Park,AS-866,ta,அருகில் சாக்கடை அடைத்துள்ளது. இரண்டு நாட்களாக தொடர்கிறது.,sewage overflow,Sanitation,High,Never stopped,Suspected unresolved
+C-0070,0,test,2026-08-15T17:16,2026-08-17T17:16,W06,Blue Bell,AS-949,ta,இங்கே குப்பை அகற்றப்படவில்லை.,garbage,Sanitation,Normal,,New case
+C-0070,1,test,2026-08-23T18:16,,W06,Blue Bell,AS-949,en,This morning rubbish remains uncollected. Please investigate.,garbage,Sanitation,Normal,Never stopped,Suspected unresolved
+C-0071,0,train,2026-08-15T22:37,2026-08-17T22:37,W06,Maple Stand,AS-041,tanglish,Inga sakkadai nirambi irukku. Rendu naal aachu.,sewage overflow,Sanitation,High,,New case
+C-0071,1,train,2026-08-21T23:37,,W06,Maple Stand,AS-041,en,Residents confirm the drain is overflowing. The situation is rapidly worsening.,sewage overflow,Sanitation,High,"Stopped, then returned",Possible recurrence
+C-0072,0,train,2026-08-16T03:37,2026-08-18T03:37,W06,Green Circle,AS-124,en,Could you investigate why waste has been dumped?,garbage,Sanitation,Normal,,New case
+C-0072,1,train,2026-08-22T04:37,,W06,Green Circle,AS-124,ta,இன்று குப்பை குவிந்துள்ளது.,garbage,Sanitation,Normal,"Stopped, then returned",Possible recurrence
+C-0073,0,train,2026-08-16T08:23,2026-08-18T08:23,W07,Lotus Gate,AS-207,en,We have noticed sewage smells very strong. The rubbish is on fire.,sewage overflow,Sanitation,Critical,,New case
+C-0073,1,train,2026-08-20T09:23,,W07,Lotus Gate,AS-207,en,Could you check why the drain needs cleaning? The situation is rapidly worsening.,sewage overflow,Sanitation,High,"Stopped, then returned",Possible recurrence
+C-0074,0,validation,2026-08-16T13:08,2026-08-18T13:08,W07,Amber Court,AS-290,en,An inspection is needed because rubbish remains uncollected. The rubbish is on fire.,garbage,Sanitation,Critical,,New case
+C-0074,1,validation,2026-08-23T14:08,,W07,Amber Court,AS-290,en,A local report says refuse bags are piling up.,garbage,Sanitation,Normal,"Stopped, then returned",Possible recurrence
+C-0075,0,test,2026-08-16T18:31,2026-08-18T18:31,W07,Pine Steps,AS-373,en,At this spot the sewer water covers the path.,sewage overflow,Sanitation,Normal,,New case
+C-0075,1,test,2026-08-19T19:31,,W07,Pine Steps,AS-373,tanglish,Enga side la sakkadai nirambi irukku.,sewage overflow,Sanitation,Normal,"Stopped, then returned",Possible recurrence
+C-0076,0,train,2026-08-16T23:48,2026-08-18T23:48,W07,Cedar Stop,AS-456,tanglish,Inga kuppai romba irukku. Ippo immediate danger irukku.,garbage,Sanitation,Critical,,New case
+C-0076,1,train,2026-08-20T00:48,,W07,Cedar Stop,,en,Residents confirm the trash is scattered outside.,garbage,Sanitation,Normal,Unsure,Uncertain
+C-0077,0,train,2026-08-17T04:55,2026-08-19T04:55,W07,Willow Hall,AS-539,en,Could you investigate why the drain needs cleaning?,sewage overflow,Sanitation,Normal,,New case
+C-0077,1,train,2026-08-20T05:55,,W07,Willow Hall,,ta,இன்று சாக்கடை அடைத்துள்ளது.,sewage overflow,Sanitation,Normal,Unsure,Uncertain
+C-0078,0,train,2026-08-17T09:09,2026-08-19T09:09,W07,Orchid Plaza,AS-622,en,We have noticed refuse bags are piling up. The situation is rapidly worsening.,garbage,Sanitation,High,,New case
+C-0078,1,train,2026-08-25T10:09,,W07,Orchid Plaza,,en,Could you check why garbage collection was missed?,garbage,Sanitation,Normal,Unsure,Uncertain
+C-0079,0,validation,2026-08-17T14:10,2026-08-19T14:10,W07,Reed Square,AS-705,tanglish,Pakkathula sakkadai nirambi irukku.,sewage overflow,Sanitation,Normal,,New case
+C-0079,1,validation,2026-08-25T15:10,,W07,Reed Square,,en,A local report says sewage is pooling. The situation is rapidly worsening.,sewage overflow,Sanitation,High,Unsure,Uncertain
+C-0080,0,test,2026-08-17T19:27,2026-08-19T19:27,W07,Sky Arch,AS-788,en,At this spot litter covers the lane. The situation is rapidly worsening.,garbage,Sanitation,High,,New case
+C-0080,1,test,2026-08-24T20:27,,W07,Sky Arch,,en,This morning the trash is scattered outside. Please investigate.,garbage,Sanitation,Normal,Unsure,Uncertain
+C-0081,0,train,2026-08-18T00:04,,W07,Jade Park,AS-871,en,Our neighbours say mosquito numbers are rising.,mosquito,Health,Normal,,New case
+C-0081,1,train,2026-08-24T01:04,,W07,Jade Park,AS-871,en,Residents confirm mosquitoes are breeding. Several people are sick.,mosquito,Health,High,,Open repeat
+C-0082,0,train,2026-08-18T05:24,,W07,Blue Bell,AS-954,ta,இன்று காய்ச்சல் பரவுகிறது. இரண்டு நாட்களாக தொடர்கிறது.,illness,Health,High,,New case
+C-0082,1,train,2026-08-25T06:24,,W07,Blue Bell,AS-954,en,I found that children have fever.,illness,Health,Normal,,Open repeat
+C-0083,0,train,2026-08-18T10:29,,W07,Maple Stand,AS-046,en,We have noticed the hospital needs more medicine.,clinic,Health,Normal,,New case
+C-0083,1,train,2026-08-25T11:29,,W07,Maple Stand,AS-046,tanglish,Inga ippo clinic la marundhu illa. Ippo immediate danger irukku.,clinic,Health,Critical,,Open repeat
+C-0084,0,validation,2026-08-18T15:16,,W07,Green Circle,AS-129,en,An inspection is needed because family members feel unwell.,illness,Health,Normal,,New case
+C-0084,1,validation,2026-08-25T16:16,,W07,Green Circle,AS-129,en,A local report says people feel sick after eating. A person collapsed.,illness,Health,Critical,,Open repeat
+C-0085,0,test,2026-08-18T20:55,,W08,Lotus Gate,AS-212,en,At this spot mosquito numbers are rising.,mosquito,Health,Normal,,New case
+C-0085,1,test,2026-08-21T21:55,,W08,Lotus Gate,AS-212,ta,இங்கே கொசு அதிகம் உள்ளது.,mosquito,Health,Normal,,Open repeat
+C-0086,0,train,2026-08-19T01:43,2026-08-21T01:43,W08,Amber Court,AS-295,en,Our neighbours say children have fever.,illness,Health,Normal,,New case
+C-0086,1,train,2026-08-27T02:43,,W08,Amber Court,AS-295,en,Residents confirm residents report nausea. A person collapsed.,illness,Health,Critical,Never stopped,Suspected unresolved
+C-0087,0,train,2026-08-19T06:07,2026-08-21T06:07,W08,Pine Steps,AS-378,ta,இன்று மருத்துவமனை மருந்து பற்றாக்குறை.,clinic,Health,Normal,,New case
+C-0087,1,train,2026-08-27T07:07,,W08,Pine Steps,AS-378,en,I found that the clinic lacks medicines.,clinic,Health,Normal,Never stopped,Suspected unresolved
+C-0088,0,train,2026-08-19T11:34,2026-08-21T11:34,W08,Cedar Stop,AS-461,en,We have noticed people feel sick after eating. Several people are sick.,illness,Health,High,,New case
+C-0088,1,train,2026-08-24T12:34,,W08,Cedar Stop,AS-461,tanglish,Inga ippo kaaichal vandhu irukku. Rendu naal aachu.,illness,Health,High,Never stopped,Suspected unresolved
+C-0089,0,validation,2026-08-19T16:49,2026-08-21T16:49,W08,Willow Hall,AS-544,ta,அருகில் கொசு அதிகம் உள்ளது.,mosquito,Health,Normal,,New case
+C-0089,1,validation,2026-08-27T17:49,,W08,Willow Hall,AS-544,en,A local report says larvae are in standing water.,mosquito,Health,Normal,Never stopped,Suspected unresolved
+C-0090,0,test,2026-08-19T21:21,2026-08-21T21:21,W08,Orchid Plaza,AS-627,en,At this spot children have fever. A person collapsed.,illness,Health,Critical,,New case
+C-0090,1,test,2026-08-22T22:21,,W08,Orchid Plaza,AS-627,en,This morning residents report nausea. Please investigate. Several people are sick.,illness,Health,High,Never stopped,Suspected unresolved
+C-0091,0,train,2026-08-20T02:18,2026-08-22T02:18,W08,Reed Square,AS-710,en,Our neighbours say the clinic lacks medicines.,clinic,Health,Normal,,New case
+C-0091,1,train,2026-08-26T03:18,,W08,Reed Square,,en,Residents confirm the medical dispensary has no stock.,clinic,Health,Normal,"Stopped, then returned",Possible recurrence
+C-0092,0,train,2026-08-20T07:10,2026-08-22T07:10,W08,Sky Arch,AS-793,ta,இன்று காய்ச்சல் அதிகமாக உள்ளது. உடனடி ஆபத்து உள்ளது.,illness,Health,Critical,,New case
+C-0092,1,train,2026-08-26T08:10,,W08,Sky Arch,,en,I found that diarrhoea cases have appeared. Several people are sick.,illness,Health,High,"Stopped, then returned",Possible recurrence
+C-0093,0,train,2026-08-20T12:00,2026-08-22T12:00,W08,Jade Park,AS-876,en,We have noticed larvae are in standing water. A person collapsed.,mosquito,Health,Critical,,New case
+C-0093,1,train,2026-08-28T13:00,,W08,Jade Park,,tanglish,Inga ippo kosu thollai adhigam.,mosquito,Health,Normal,"Stopped, then returned",Possible recurrence
+C-0094,0,validation,2026-08-20T17:46,2026-08-22T17:46,W08,Blue Bell,AS-959,en,An inspection is needed because residents report nausea.,illness,Health,Normal,,New case
+C-0094,1,validation,2026-08-25T18:46,,W08,Blue Bell,,tanglish,Pakkathula kaichal neraya irukku.,illness,Health,Normal,"Stopped, then returned",Possible recurrence
+C-0095,0,test,2026-08-20T22:32,2026-08-22T22:32,W08,Maple Stand,AS-051,tanglish,Enga side la clinic la marundhu illa. Rendu naal aachu.,clinic,Health,High,,New case
+C-0095,1,test,2026-08-24T23:32,,W08,Maple Stand,,en,This morning the medical dispensary has no stock. Please investigate.,clinic,Health,Normal,"Stopped, then returned",Possible recurrence
+C-0096,0,train,2026-08-21T03:32,2026-08-23T03:32,W08,Green Circle,AS-134,en,Our neighbours say diarrhoea cases have appeared.,illness,Health,Normal,,New case
+C-0096,1,train,2026-08-24T04:32,,W08,Green Circle,AS-134,en,Residents confirm family members feel unwell.,illness,Health,Normal,Unsure,Uncertain
+C-0097,0,train,2026-08-21T08:55,2026-08-23T08:55,W09,Lotus Gate,AS-217,ta,இன்று கொசு அதிகம் உள்ளது. இரண்டு நாட்களாக தொடர்கிறது.,mosquito,Health,High,,New case
+C-0097,1,train,2026-08-29T09:55,,W09,Lotus Gate,AS-217,en,I found that mosquito numbers are rising.,mosquito,Health,Normal,Unsure,Uncertain
+C-0098,0,train,2026-08-21T13:19,2026-08-23T13:19,W09,Amber Court,AS-300,en,We have noticed fever cases are rising.,illness,Health,Normal,,New case
+C-0098,1,train,2026-08-29T14:19,,W09,Amber Court,AS-300,tanglish,Inga ippo kaichal neraya irukku. Rendu naal aachu.,illness,Health,High,Unsure,Uncertain
+C-0099,0,validation,2026-08-21T18:32,2026-08-23T18:32,W09,Pine Steps,AS-383,en,An inspection is needed because the medical dispensary has no stock. Several people are sick.,clinic,Health,High,,New case
+C-0099,1,validation,2026-08-28T19:32,,W09,Pine Steps,AS-383,en,A local report says the hospital needs more medicine.,clinic,Health,Normal,Unsure,Uncertain
+C-0100,0,test,2026-08-21T23:12,2026-08-23T23:12,W09,Cedar Stop,AS-466,en,At this spot diarrhoea cases have appeared.,illness,Health,Normal,,New case
+C-0100,1,test,2026-08-26T00:12,,W09,Cedar Stop,AS-466,en,This morning family members feel unwell. Please investigate. A person collapsed.,illness,Health,Critical,Unsure,Uncertain
+C-0101,0,train,2026-08-22T04:23,,W09,Willow Hall,AS-549,en,Our neighbours say police patrol is needed. There are violent threats.,public safety,Police,High,,New case
+C-0101,1,train,2026-08-26T05:23,,W09,Willow Hall,AS-549,ta,இங்கு காவல் ரோந்து தேவை.,public safety,Police,Normal,,Open repeat
+C-0102,0,train,2026-08-22T09:34,,W09,Orchid Plaza,AS-632,en,Could you investigate why the break-in was reported?,theft,Police,Normal,,New case
+C-0102,1,train,2026-08-29T10:34,,W09,Orchid Plaza,AS-632,en,I found that someone is stealing goods. An armed assault is happening.,theft,Police,Critical,,Open repeat
+C-0103,0,train,2026-08-22T14:00,,W09,Reed Square,AS-715,tanglish,Inga ippo mirattal vandhuchu.,public safety,Police,Normal,,New case
+C-0103,1,train,2026-08-29T15:00,,W09,Reed Square,AS-715,en,Could you check why the fight is disturbing residents? An armed assault is happening.,public safety,Police,Critical,,Open repeat
+C-0104,0,validation,2026-08-22T19:20,,W09,Sky Arch,AS-798,en,An inspection is needed because the bicycle was stolen.,theft,Police,Normal,,New case
+C-0104,1,validation,2026-08-28T20:20,,W09,Sky Arch,AS-798,ta,அருகில் மிதிவண்டி திருட்டு நடந்தது.,theft,Police,Normal,,Open repeat
+C-0105,0,test,2026-08-23T00:01,,W09,Jade Park,AS-881,ta,இங்கே காவல் ரோந்து தேவை. இரண்டு நாட்களாக தொடர்கிறது.,public safety,Police,High,,New case
+C-0105,1,test,2026-08-26T01:01,,W09,Jade Park,AS-881,en,This morning the group is intimidating passersby. Please investigate. There are violent threats.,public safety,Police,High,,Open repeat
+C-0106,0,train,2026-08-23T05:23,2026-08-25T05:23,W09,Blue Bell,AS-964,en,Our neighbours say someone is stealing goods.,theft,Police,Normal,,New case
+C-0106,1,train,2026-08-28T06:23,,W09,Blue Bell,,ta,இங்கு கடையில் திருட்டு நடந்தது.,theft,Police,Normal,Never stopped,Suspected unresolved
+C-0107,0,train,2026-08-23T10:15,2026-08-25T10:15,W09,Maple Stand,AS-056,en,Could you investigate why the fight is disturbing residents? There are violent threats.,public safety,Police,High,,New case
+C-0107,1,train,2026-08-26T11:15,,W09,Maple Stand,,en,I found that the brawl has broken out. There are violent threats.,public safety,Police,High,Never stopped,Suspected unresolved
+C-0108,0,train,2026-08-23T15:15,2026-08-25T15:15,W09,Green Circle,AS-139,tanglish,Inga ippo cycle thiruttu nadandhuchu.,theft,Police,Normal,,New case
+C-0108,1,train,2026-08-30T16:15,,W09,Green Circle,,en,Could you check why thieves took a bike?,theft,Police,Normal,Never stopped,Suspected unresolved
+C-0109,0,validation,2026-08-23T20:05,2026-08-25T20:05,W10,Lotus Gate,AS-222,en,An inspection is needed because the group is intimidating passersby. An armed assault is happening.,public safety,Police,Critical,,New case
+C-0109,1,validation,2026-08-26T21:05,,W10,Lotus Gate,,en,A local report says people are being harassed. There are violent threats.,public safety,Police,High,Never stopped,Suspected unresolved
+C-0110,0,test,2026-08-24T01:46,2026-08-26T01:46,W10,Amber Court,AS-305,en,At this spot someone is stealing goods. An armed assault is happening.,theft,Police,Critical,,New case
+C-0110,1,test,2026-08-30T02:46,,W10,Amber Court,,tanglish,Enga side la kadaiyil thiruttu nadakuthu.,theft,Police,Normal,Never stopped,Suspected unresolved
+C-0111,0,train,2026-08-24T06:52,2026-08-26T06:52,W10,Pine Steps,AS-388,en,Our neighbours say the brawl has broken out. An armed assault is happening.,public safety,Police,Critical,,New case
+C-0111,1,train,2026-08-27T07:52,,W10,Pine Steps,AS-388,ta,இங்கு மிரட்டல் தொடர்கிறது. இரண்டு நாட்களாக தொடர்கிறது.,public safety,Police,High,"Stopped, then returned",Possible recurrence
+C-0112,0,train,2026-08-24T11:48,2026-08-26T11:48,W10,Cedar Stop,AS-471,en,Could you investigate why thieves took a bike? An armed assault is happening.,theft,Police,Critical,,New case
+C-0112,1,train,2026-08-31T12:48,,W10,Cedar Stop,AS-471,en,I found that someone stole a parked scooter.,theft,Police,Normal,"Stopped, then returned",Possible recurrence
+C-0113,0,train,2026-08-24T16:49,2026-08-26T16:49,W10,Willow Hall,AS-554,tanglish,Inga ippo kaaval patrol venum.,public safety,Police,Normal,,New case
+C-0113,1,train,2026-08-28T17:49,,W10,Willow Hall,AS-554,en,Could you check why harassment occurs at night?,public safety,Police,Normal,"Stopped, then returned",Possible recurrence
+C-0114,0,validation,2026-08-24T21:08,2026-08-26T21:08,W10,Orchid Plaza,AS-637,tanglish,Pakkathula kadaiyil thiruttu nadakuthu. Rendu naal aachu.,theft,Police,High,,New case
+C-0114,1,validation,2026-09-01T22:08,,W10,Orchid Plaza,AS-637,en,A local report says the theft was reported inside.,theft,Police,Normal,"Stopped, then returned",Possible recurrence
+C-0115,0,test,2026-08-25T02:30,2026-08-27T02:30,W10,Reed Square,AS-720,en,At this spot the brawl has broken out.,public safety,Police,Normal,,New case
+C-0115,1,test,2026-09-01T03:30,,W10,Reed Square,AS-720,en,This morning police help is requested for a fight. Please investigate. There are violent threats.,public safety,Police,High,"Stopped, then returned",Possible recurrence
+C-0116,0,train,2026-08-25T07:10,2026-08-27T07:10,W10,Sky Arch,AS-803,en,Our neighbours say someone stole a parked scooter. There are violent threats.,theft,Police,High,,New case
+C-0116,1,train,2026-08-30T08:10,,W10,Sky Arch,AS-803,ta,இங்கு மிதிவண்டி திருட்டு நடந்தது.,theft,Police,Normal,Unsure,Uncertain
+C-0117,0,train,2026-08-25T12:33,2026-08-27T12:33,W10,Jade Park,AS-886,en,Could you investigate why harassment occurs at night?,public safety,Police,Normal,,New case
+C-0117,1,train,2026-09-01T13:33,,W10,Jade Park,AS-886,en,I found that police patrol is needed. There are violent threats.,public safety,Police,High,Unsure,Uncertain
+C-0118,0,train,2026-08-25T17:27,2026-08-27T17:27,W10,Blue Bell,AS-969,tanglish,Inga ippo kadaiyil thiruttu nadakuthu. Rendu naal aachu.,theft,Police,High,,New case
+C-0118,1,train,2026-08-29T18:27,,W10,Blue Bell,AS-969,en,Could you check why the break-in was reported?,theft,Police,Normal,Unsure,Uncertain
+C-0119,0,validation,2026-08-25T22:34,2026-08-27T22:34,W10,Maple Stand,AS-061,en,An inspection is needed because police help is requested for a fight.,public safety,Police,Normal,,New case
+C-0119,1,validation,2026-09-02T23:34,,W10,Maple Stand,AS-061,en,A local report says trespassing keeps happening. An armed assault is happening.,public safety,Police,Critical,Unsure,Uncertain
+C-0120,0,test,2026-08-26T03:44,2026-08-28T03:44,W10,Green Circle,AS-144,en,At this spot someone stole a parked scooter.,theft,Police,Normal,,New case
+C-0120,1,test,2026-08-30T04:44,,W10,Green Circle,AS-144,en,This morning the bicycle was stolen. Please investigate. An armed assault is happening.,theft,Police,Critical,Unsure,Uncertain
+I-0000,0,train,2026-10-01T08:02:00,,W11,Lotus Gate,K0-00,en,"Today, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0000,1,train,2026-10-04T08:02:00,,W11,Lotus Gate,K0-00,hi,पास में पाइप से पानी टपक रहा है,pipe leak,Water Supply,Normal,,Open repeat
+I-0001,0,train,2026-10-02T08:18:00,2026-10-03T08:18:00,W11,Amber Court,K0-01,en,"Today, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0001,1,train,2026-10-05T08:18:00,,W11,Amber Court,K0-01,te,ఇక్కడ పైపు నుంచి నీరు కారుతోంది,pipe leak,Water Supply,Normal,Never stopped,Suspected unresolved
+I-0002,0,train,2026-10-03T08:44:00,2026-10-04T08:44:00,W11,Pine Steps,K0-02,en,"Near the entrance, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0002,1,train,2026-10-06T08:44:00,,W11,Pine Steps,K0-02,hi,यहाँ पाइप से पानी टपक रहा है,pipe leak,Water Supply,Normal,"Stopped, then returned",Possible recurrence
+I-0003,0,train,2026-10-04T08:48:00,2026-10-05T08:48:00,W11,Cedar Stop,K0-03,en,"Near the entrance, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0003,1,train,2026-10-07T08:48:00,,W11,Cedar Stop,K0-03,te,ఇప్పుడు పైపు నుంచి నీరు కారుతోంది,pipe leak,Water Supply,Normal,Unsure,Uncertain
+I-0004,0,train,2026-10-05T08:09:00,,W11,Willow Hall,K0-04,en,"This morning, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0004,1,train,2026-10-08T08:09:00,,W11,Willow Hall,K0-04,hi,आज पाइप से पानी टपक रहा है,pipe leak,Water Supply,Normal,,Open repeat
+I-0005,0,train,2026-10-06T08:29:00,2026-10-07T08:29:00,W11,Orchid Plaza,K0-05,en,"This morning, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0005,1,train,2026-10-09T08:29:00,,W11,Orchid Plaza,K0-05,te,ఉదయం పైపు నుంచి నీరు కారుతోంది,pipe leak,Water Supply,Normal,Never stopped,Suspected unresolved
+I-0006,0,validation,2026-10-07T08:23:00,2026-10-08T08:23:00,W11,Reed Square,K0-06,en,"Here, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0006,1,validation,2026-10-10T08:23:00,,W11,Reed Square,K0-06,hi,सुबह पाइप से पानी टपक रहा है,pipe leak,Water Supply,Normal,"Stopped, then returned",Possible recurrence
+I-0007,0,validation,2026-10-08T08:42:00,2026-10-09T08:42:00,W11,Sky Arch,K0-07,en,"Here, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0007,1,validation,2026-10-11T08:42:00,,W11,Sky Arch,K0-07,te,మళ్ళీ పైపు నుంచి నీరు కారుతోంది,pipe leak,Water Supply,Normal,Unsure,Uncertain
+I-0008,0,test,2026-10-09T08:44:00,,W11,Jade Park,K0-08,en,"Again, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0008,1,test,2026-10-12T08:44:00,,W11,Jade Park,K0-08,hi,इस जगह पाइप से पानी टपक रहा है,pipe leak,Water Supply,Normal,,Open repeat
+I-0009,0,test,2026-10-10T08:50:00,2026-10-11T08:50:00,W11,Blue Bell,K0-09,en,"Again, pipe is leaking.",pipe leak,Water Supply,Normal,,New case
+I-0009,1,test,2026-10-13T08:50:00,,W11,Blue Bell,K0-09,te,ఈ ప్రాంతంలో పైపు నుంచి నీరు కారుతోంది,pipe leak,Water Supply,Normal,Never stopped,Suspected unresolved
+I-0100,0,train,2026-10-01T08:06:00,2026-10-02T08:06:00,W12,Lotus Gate,K1-00,en,"Today, road has a pothole.",road damage,Roads,Normal,,New case
+I-0100,1,train,2026-10-04T08:06:00,,W12,Lotus Gate,K1-00,hi,पास में सड़क पर गड्ढा है,road damage,Roads,Normal,Never stopped,Suspected unresolved
+I-0101,0,train,2026-10-02T08:29:00,2026-10-03T08:29:00,W12,Amber Court,K1-01,en,"Today, road has a pothole.",road damage,Roads,Normal,,New case
+I-0101,1,train,2026-10-05T08:29:00,,W12,Amber Court,K1-01,te,ఇక్కడ రోడ్డుపై గుంత ఉంది,road damage,Roads,Normal,"Stopped, then returned",Possible recurrence
+I-0102,0,train,2026-10-03T08:38:00,2026-10-04T08:38:00,W12,Pine Steps,K1-02,en,"Near the entrance, road has a pothole.",road damage,Roads,Normal,,New case
+I-0102,1,train,2026-10-06T08:38:00,,W12,Pine Steps,K1-02,hi,यहाँ सड़क पर गड्ढा है,road damage,Roads,Normal,Unsure,Uncertain
+I-0103,0,train,2026-10-04T08:31:00,,W12,Cedar Stop,K1-03,en,"Near the entrance, road has a pothole.",road damage,Roads,Normal,,New case
+I-0103,1,train,2026-10-07T08:31:00,,W12,Cedar Stop,K1-03,te,ఇప్పుడు రోడ్డుపై గుంత ఉంది,road damage,Roads,Normal,,Open repeat
+I-0104,0,train,2026-10-05T08:38:00,2026-10-06T08:38:00,W12,Willow Hall,K1-04,en,"This morning, road has a pothole.",road damage,Roads,Normal,,New case
+I-0104,1,train,2026-10-08T08:38:00,,W12,Willow Hall,K1-04,hi,आज सड़क पर गड्ढा है,road damage,Roads,Normal,Never stopped,Suspected unresolved
+I-0105,0,train,2026-10-06T08:01:00,2026-10-07T08:01:00,W12,Orchid Plaza,K1-05,en,"This morning, road has a pothole.",road damage,Roads,Normal,,New case
+I-0105,1,train,2026-10-09T08:01:00,,W12,Orchid Plaza,K1-05,te,ఉదయం రోడ్డుపై గుంత ఉంది,road damage,Roads,Normal,"Stopped, then returned",Possible recurrence
+I-0106,0,validation,2026-10-07T08:32:00,2026-10-08T08:32:00,W12,Reed Square,K1-06,en,"Here, road has a pothole.",road damage,Roads,Normal,,New case
+I-0106,1,validation,2026-10-10T08:32:00,,W12,Reed Square,K1-06,hi,सुबह सड़क पर गड्ढा है,road damage,Roads,Normal,Unsure,Uncertain
+I-0107,0,validation,2026-10-08T08:27:00,,W12,Sky Arch,K1-07,en,"Here, road has a pothole.",road damage,Roads,Normal,,New case
+I-0107,1,validation,2026-10-11T08:27:00,,W12,Sky Arch,K1-07,te,మళ్ళీ రోడ్డుపై గుంత ఉంది,road damage,Roads,Normal,,Open repeat
+I-0108,0,test,2026-10-09T08:36:00,2026-10-10T08:36:00,W12,Jade Park,K1-08,en,"Again, road has a pothole.",road damage,Roads,Normal,,New case
+I-0108,1,test,2026-10-12T08:36:00,,W12,Jade Park,K1-08,hi,इस जगह सड़क पर गड्ढा है,road damage,Roads,Normal,Never stopped,Suspected unresolved
+I-0109,0,test,2026-10-10T08:23:00,2026-10-11T08:23:00,W12,Blue Bell,K1-09,en,"Again, road has a pothole.",road damage,Roads,Normal,,New case
+I-0109,1,test,2026-10-13T08:23:00,,W12,Blue Bell,K1-09,te,ఈ ప్రాంతంలో రోడ్డుపై గుంత ఉంది,road damage,Roads,Normal,"Stopped, then returned",Possible recurrence
+I-0200,0,train,2026-10-01T08:39:00,2026-10-02T08:39:00,W13,Lotus Gate,K2-00,en,"Today, power cut continues.",power outage,Electricity,Normal,,New case
+I-0200,1,train,2026-10-04T08:39:00,,W13,Lotus Gate,K2-00,hi,पास में बिजली नहीं आ रही है,power outage,Electricity,Normal,"Stopped, then returned",Possible recurrence
+I-0201,0,train,2026-10-02T08:54:00,2026-10-03T08:54:00,W13,Amber Court,K2-01,en,"Today, power cut continues.",power outage,Electricity,Normal,,New case
+I-0201,1,train,2026-10-05T08:54:00,,W13,Amber Court,K2-01,te,ఇక్కడ కరెంట్ పోయింది,power outage,Electricity,Normal,Unsure,Uncertain
+I-0202,0,train,2026-10-03T08:35:00,,W13,Pine Steps,K2-02,en,"Near the entrance, power cut continues.",power outage,Electricity,Normal,,New case
+I-0202,1,train,2026-10-06T08:35:00,,W13,Pine Steps,K2-02,hi,यहाँ बिजली नहीं आ रही है,power outage,Electricity,Normal,,Open repeat
+I-0203,0,train,2026-10-04T08:56:00,2026-10-05T08:56:00,W13,Cedar Stop,K2-03,en,"Near the entrance, power cut continues.",power outage,Electricity,Normal,,New case
+I-0203,1,train,2026-10-07T08:56:00,,W13,Cedar Stop,K2-03,te,ఇప్పుడు కరెంట్ పోయింది,power outage,Electricity,Normal,Never stopped,Suspected unresolved
+I-0204,0,train,2026-10-05T08:48:00,2026-10-06T08:48:00,W13,Willow Hall,K2-04,en,"This morning, power cut continues.",power outage,Electricity,Normal,,New case
+I-0204,1,train,2026-10-08T08:48:00,,W13,Willow Hall,K2-04,hi,आज बिजली नहीं आ रही है,power outage,Electricity,Normal,"Stopped, then returned",Possible recurrence
+I-0205,0,train,2026-10-06T08:27:00,2026-10-07T08:27:00,W13,Orchid Plaza,K2-05,en,"This morning, power cut continues.",power outage,Electricity,Normal,,New case
+I-0205,1,train,2026-10-09T08:27:00,,W13,Orchid Plaza,K2-05,te,ఉదయం కరెంట్ పోయింది,power outage,Electricity,Normal,Unsure,Uncertain
+I-0206,0,validation,2026-10-07T08:25:00,,W13,Reed Square,K2-06,en,"Here, power cut continues.",power outage,Electricity,Normal,,New case
+I-0206,1,validation,2026-10-10T08:25:00,,W13,Reed Square,K2-06,hi,सुबह बिजली नहीं आ रही है,power outage,Electricity,Normal,,Open repeat
+I-0207,0,validation,2026-10-08T08:11:00,2026-10-09T08:11:00,W13,Sky Arch,K2-07,en,"Here, power cut continues.",power outage,Electricity,Normal,,New case
+I-0207,1,validation,2026-10-11T08:11:00,,W13,Sky Arch,K2-07,te,మళ్ళీ కరెంట్ పోయింది,power outage,Electricity,Normal,Never stopped,Suspected unresolved
+I-0208,0,test,2026-10-09T08:03:00,2026-10-10T08:03:00,W13,Jade Park,K2-08,en,"Again, power cut continues.",power outage,Electricity,Normal,,New case
+I-0208,1,test,2026-10-12T08:03:00,,W13,Jade Park,K2-08,hi,इस जगह बिजली नहीं आ रही है,power outage,Electricity,Normal,"Stopped, then returned",Possible recurrence
+I-0209,0,test,2026-10-10T08:54:00,2026-10-11T08:54:00,W13,Blue Bell,K2-09,en,"Again, power cut continues.",power outage,Electricity,Normal,,New case
+I-0209,1,test,2026-10-13T08:54:00,,W13,Blue Bell,K2-09,te,ఈ ప్రాంతంలో కరెంట్ పోయింది,power outage,Electricity,Normal,Unsure,Uncertain
+I-0300,0,train,2026-10-01T08:06:00,2026-10-02T08:06:00,W14,Lotus Gate,K3-00,en,"Today, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0300,1,train,2026-10-04T08:06:00,,W14,Lotus Gate,K3-00,hi,पास में कचरा नहीं उठाया गया,garbage,Sanitation,Normal,Unsure,Uncertain
+I-0301,0,train,2026-10-02T08:52:00,,W14,Amber Court,K3-01,en,"Today, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0301,1,train,2026-10-05T08:52:00,,W14,Amber Court,K3-01,te,ఇక్కడ చెత్త తీయలేదు,garbage,Sanitation,Normal,,Open repeat
+I-0302,0,train,2026-10-03T08:07:00,2026-10-04T08:07:00,W14,Pine Steps,K3-02,en,"Near the entrance, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0302,1,train,2026-10-06T08:07:00,,W14,Pine Steps,K3-02,hi,यहाँ कचरा नहीं उठाया गया,garbage,Sanitation,Normal,Never stopped,Suspected unresolved
+I-0303,0,train,2026-10-04T08:24:00,2026-10-05T08:24:00,W14,Cedar Stop,K3-03,en,"Near the entrance, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0303,1,train,2026-10-07T08:24:00,,W14,Cedar Stop,K3-03,te,ఇప్పుడు చెత్త తీయలేదు,garbage,Sanitation,Normal,"Stopped, then returned",Possible recurrence
+I-0304,0,train,2026-10-05T08:09:00,2026-10-06T08:09:00,W14,Willow Hall,K3-04,en,"This morning, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0304,1,train,2026-10-08T08:09:00,,W14,Willow Hall,K3-04,hi,आज कचरा नहीं उठाया गया,garbage,Sanitation,Normal,Unsure,Uncertain
+I-0305,0,train,2026-10-06T08:06:00,,W14,Orchid Plaza,K3-05,en,"This morning, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0305,1,train,2026-10-09T08:06:00,,W14,Orchid Plaza,K3-05,te,ఉదయం చెత్త తీయలేదు,garbage,Sanitation,Normal,,Open repeat
+I-0306,0,validation,2026-10-07T08:10:00,2026-10-08T08:10:00,W14,Reed Square,K3-06,en,"Here, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0306,1,validation,2026-10-10T08:10:00,,W14,Reed Square,K3-06,hi,सुबह कचरा नहीं उठाया गया,garbage,Sanitation,Normal,Never stopped,Suspected unresolved
+I-0307,0,validation,2026-10-08T08:32:00,2026-10-09T08:32:00,W14,Sky Arch,K3-07,en,"Here, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0307,1,validation,2026-10-11T08:32:00,,W14,Sky Arch,K3-07,te,మళ్ళీ చెత్త తీయలేదు,garbage,Sanitation,Normal,"Stopped, then returned",Possible recurrence
+I-0308,0,test,2026-10-09T08:53:00,2026-10-10T08:53:00,W14,Jade Park,K3-08,en,"Again, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0308,1,test,2026-10-12T08:53:00,,W14,Jade Park,K3-08,hi,इस जगह कचरा नहीं उठाया गया,garbage,Sanitation,Normal,Unsure,Uncertain
+I-0309,0,test,2026-10-10T08:31:00,,W14,Blue Bell,K3-09,en,"Again, garbage is piling up.",garbage,Sanitation,Normal,,New case
+I-0309,1,test,2026-10-13T08:31:00,,W14,Blue Bell,K3-09,te,ఈ ప్రాంతంలో చెత్త తీయలేదు,garbage,Sanitation,Normal,,Open repeat
+I-0400,0,train,2026-10-01T08:08:00,,W15,Lotus Gate,K4-00,en,"Today, fever cases have risen.",illness,Health,Normal,,New case
+I-0400,1,train,2026-10-04T08:08:00,,W15,Lotus Gate,K4-00,hi,पास में बुखार के मामले बढ़ रहे हैं,illness,Health,Normal,,Open repeat
+I-0401,0,train,2026-10-02T08:49:00,2026-10-03T08:49:00,W15,Amber Court,K4-01,en,"Today, fever cases have risen.",illness,Health,Normal,,New case
+I-0401,1,train,2026-10-05T08:49:00,,W15,Amber Court,K4-01,te,ఇక్కడ జ్వరం కేసులు పెరిగాయి,illness,Health,Normal,Never stopped,Suspected unresolved
+I-0402,0,train,2026-10-03T08:24:00,2026-10-04T08:24:00,W15,Pine Steps,K4-02,en,"Near the entrance, fever cases have risen.",illness,Health,Normal,,New case
+I-0402,1,train,2026-10-06T08:24:00,,W15,Pine Steps,K4-02,hi,यहाँ बुखार के मामले बढ़ रहे हैं,illness,Health,Normal,"Stopped, then returned",Possible recurrence
+I-0403,0,train,2026-10-04T08:38:00,2026-10-05T08:38:00,W15,Cedar Stop,K4-03,en,"Near the entrance, fever cases have risen.",illness,Health,Normal,,New case
+I-0403,1,train,2026-10-07T08:38:00,,W15,Cedar Stop,K4-03,te,ఇప్పుడు జ్వరం కేసులు పెరిగాయి,illness,Health,Normal,Unsure,Uncertain
+I-0404,0,train,2026-10-05T08:32:00,,W15,Willow Hall,K4-04,en,"This morning, fever cases have risen.",illness,Health,Normal,,New case
+I-0404,1,train,2026-10-08T08:32:00,,W15,Willow Hall,K4-04,hi,आज बुखार के मामले बढ़ रहे हैं,illness,Health,Normal,,Open repeat
+I-0405,0,train,2026-10-06T08:17:00,2026-10-07T08:17:00,W15,Orchid Plaza,K4-05,en,"This morning, fever cases have risen.",illness,Health,Normal,,New case
+I-0405,1,train,2026-10-09T08:17:00,,W15,Orchid Plaza,K4-05,te,ఉదయం జ్వరం కేసులు పెరిగాయి,illness,Health,Normal,Never stopped,Suspected unresolved
+I-0406,0,validation,2026-10-07T08:36:00,2026-10-08T08:36:00,W15,Reed Square,K4-06,en,"Here, fever cases have risen.",illness,Health,Normal,,New case
+I-0406,1,validation,2026-10-10T08:36:00,,W15,Reed Square,K4-06,hi,सुबह बुखार के मामले बढ़ रहे हैं,illness,Health,Normal,"Stopped, then returned",Possible recurrence
+I-0407,0,validation,2026-10-08T08:11:00,2026-10-09T08:11:00,W15,Sky Arch,K4-07,en,"Here, fever cases have risen.",illness,Health,Normal,,New case
+I-0407,1,validation,2026-10-11T08:11:00,,W15,Sky Arch,K4-07,te,మళ్ళీ జ్వరం కేసులు పెరిగాయి,illness,Health,Normal,Unsure,Uncertain
+I-0408,0,test,2026-10-09T08:24:00,,W15,Jade Park,K4-08,en,"Again, fever cases have risen.",illness,Health,Normal,,New case
+I-0408,1,test,2026-10-12T08:24:00,,W15,Jade Park,K4-08,hi,इस जगह बुखार के मामले बढ़ रहे हैं,illness,Health,Normal,,Open repeat
+I-0409,0,test,2026-10-10T08:04:00,2026-10-11T08:04:00,W15,Blue Bell,K4-09,en,"Again, fever cases have risen.",illness,Health,Normal,,New case
+I-0409,1,test,2026-10-13T08:04:00,,W15,Blue Bell,K4-09,te,ఈ ప్రాంతంలో జ్వరం కేసులు పెరిగాయి,illness,Health,Normal,Never stopped,Suspected unresolved
+I-0500,0,train,2026-10-01T08:03:00,2026-10-02T08:03:00,W16,Lotus Gate,K5-00,en,"Today, a bike was stolen.",theft,Police,Normal,,New case
+I-0500,1,train,2026-10-04T08:03:00,,W16,Lotus Gate,K5-00,hi,पास में साइकिल की चोरी हुई है,theft,Police,Normal,Never stopped,Suspected unresolved
+I-0501,0,train,2026-10-02T08:37:00,2026-10-03T08:37:00,W16,Amber Court,K5-01,en,"Today, a bike was stolen.",theft,Police,Normal,,New case
+I-0501,1,train,2026-10-05T08:37:00,,W16,Amber Court,K5-01,te,ఇక్కడ సైకిల్ దొంగతనం జరిగింది,theft,Police,Normal,"Stopped, then returned",Possible recurrence
+I-0502,0,train,2026-10-03T08:03:00,2026-10-04T08:03:00,W16,Pine Steps,K5-02,en,"Near the entrance, a bike was stolen.",theft,Police,Normal,,New case
+I-0502,1,train,2026-10-06T08:03:00,,W16,Pine Steps,K5-02,hi,यहाँ साइकिल की चोरी हुई है,theft,Police,Normal,Unsure,Uncertain
+I-0503,0,train,2026-10-04T08:11:00,,W16,Cedar Stop,K5-03,en,"Near the entrance, a bike was stolen.",theft,Police,Normal,,New case
+I-0503,1,train,2026-10-07T08:11:00,,W16,Cedar Stop,K5-03,te,ఇప్పుడు సైకిల్ దొంగతనం జరిగింది,theft,Police,Normal,,Open repeat
+I-0504,0,train,2026-10-05T08:03:00,2026-10-06T08:03:00,W16,Willow Hall,K5-04,en,"This morning, a bike was stolen.",theft,Police,Normal,,New case
+I-0504,1,train,2026-10-08T08:03:00,,W16,Willow Hall,K5-04,hi,आज साइकिल की चोरी हुई है,theft,Police,Normal,Never stopped,Suspected unresolved
+I-0505,0,train,2026-10-06T08:53:00,2026-10-07T08:53:00,W16,Orchid Plaza,K5-05,en,"This morning, a bike was stolen.",theft,Police,Normal,,New case
+I-0505,1,train,2026-10-09T08:53:00,,W16,Orchid Plaza,K5-05,te,ఉదయం సైకిల్ దొంగతనం జరిగింది,theft,Police,Normal,"Stopped, then returned",Possible recurrence
+I-0506,0,validation,2026-10-07T08:10:00,2026-10-08T08:10:00,W16,Reed Square,K5-06,en,"Here, a bike was stolen.",theft,Police,Normal,,New case
+I-0506,1,validation,2026-10-10T08:10:00,,W16,Reed Square,K5-06,hi,सुबह साइकिल की चोरी हुई है,theft,Police,Normal,Unsure,Uncertain
+I-0507,0,validation,2026-10-08T08:18:00,,W16,Sky Arch,K5-07,en,"Here, a bike was stolen.",theft,Police,Normal,,New case
+I-0507,1,validation,2026-10-11T08:18:00,,W16,Sky Arch,K5-07,te,మళ్ళీ సైకిల్ దొంగతనం జరిగింది,theft,Police,Normal,,Open repeat
+I-0508,0,test,2026-10-09T08:17:00,2026-10-10T08:17:00,W16,Jade Park,K5-08,en,"Again, a bike was stolen.",theft,Police,Normal,,New case
+I-0508,1,test,2026-10-12T08:17:00,,W16,Jade Park,K5-08,hi,इस जगह साइकिल की चोरी हुई है,theft,Police,Normal,Never stopped,Suspected unresolved
+I-0509,0,test,2026-10-10T08:56:00,2026-10-11T08:56:00,W16,Blue Bell,K5-09,en,"Again, a bike was stolen.",theft,Police,Normal,,New case
+I-0509,1,test,2026-10-13T08:56:00,,W16,Blue Bell,K5-09,te,ఈ ప్రాంతంలో సైకిల్ దొంగతనం జరిగింది,theft,Police,Normal,"Stopped, then returned",Possible recurrence

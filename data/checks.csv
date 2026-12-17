@@ -1,0 +1,37 @@
+language,department,priority,text
+English,Water Supply,Normal,The overhead tank empties before sunrise and the taps barely run.
+English,Water Supply,High,There has been no drinking water since the morning.
+English,Water Supply,Normal,Our kitchen faucet now runs brown after each refill.
+English,Roads,High,The school access road is blocked by gravel.
+English,Roads,Normal,The pavement ends at an uncovered pit on the bend.
+English,Roads,Normal,Uneven cobblestones make the crossing hard for wheelchairs.
+English,Electricity,Critical,A fallen cable is sparking beside the footbridge.
+English,Electricity,Normal,The lights along the promenade stay dark after sunset.
+English,Electricity,Normal,The voltage swings every time a machine starts.
+English,Sanitation,Normal,Please collect the broken bags of waste left behind the canteen.
+English,Sanitation,High,Sewage is overflowing behind the bakery.
+English,Sanitation,Normal,The collection truck skipped our entire block again.
+English,Health,Normal,The nurse has no vaccine doses left for tomorrow.
+English,Health,Normal,Children complain of fever after the fair.
+English,Health,High,Several people are sick after using the public tap.
+English,Police,Normal,Someone keeps breaking the locks of parked cycles.
+English,Police,Normal,We need a patrol when the last train arrives.
+English,Police,Critical,An armed assault is happening outside the station.
+Tamil,Water Supply,Normal,பொதுக் குழாயில் தண்ணீர் கசிகிறது.
+Tamil,Roads,Normal,பள்ளி அருகே சாலையில் பெரிய பள்ளம் உள்ளது.
+Tamil,Electricity,Normal,நேற்று முதல் தெருவிளக்கு வேலை செய்யவில்லை.
+Tamil,Sanitation,Normal,குப்பை தொட்டி நிரம்பி வழிகிறது.
+Tamil,Health,Normal,அரசு மருத்துவமனை அருகே கொசு அதிகமாக உள்ளது.
+Tamil,Police,Normal,கடையின் பூட்டை உடைத்து பொருட்களை எடுத்துச் சென்றனர்.
+Mixed,Water Supply,Normal,Enga veetu thanni tap la rusty colour varudhu.
+Mixed,Water Supply,High,குடிநீர் supply rendu naal varala.
+Mixed,Roads,Normal,Bus stop pakkam periya pallam near the speed breaker.
+Mixed,Roads,Normal,சாலையில் loose stones irukku near the curve.
+Mixed,Electricity,Critical,Bus stand pakkathula live wire is hanging low.
+Mixed,Electricity,Normal,எங்கள் தெருவில் power cut every evening.
+Mixed,Sanitation,Normal,Shop pinnadi kuppai pickup late aagudhu.
+Mixed,Sanitation,Normal,Near the park சாக்கடை block aagiduchu.
+Mixed,Health,Normal,Colony la moonu perukku kaichal after the function.
+Mixed,Health,Normal,Local clinic la மருந்து stock romba kammi.
+Mixed,Police,Normal,Market la phone thiruttu romba nadakuthu.
+Mixed,Police,Normal,Need காவல் ரோந்து near hostel at night.

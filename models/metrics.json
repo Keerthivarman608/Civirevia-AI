@@ -1,0 +1,327 @@
+{
+  "version": "route-v2",
+  "split": {
+    "train": 216,
+    "validation": 72,
+    "test": 72
+  },
+  "template": {
+    "total": 72,
+    "routing": 71,
+    "priority": 72,
+    "languages": {
+      "tanglish": [
+        6,
+        6
+      ],
+      "en": [
+        47,
+        48
+      ],
+      "ta": [
+        6,
+        6
+      ],
+      "hi": [
+        6,
+        6
+      ],
+      "te": [
+        6,
+        6
+      ]
+    },
+    "macro_f1": 0.9861,
+    "labels": [
+      "Electricity",
+      "Health",
+      "Police",
+      "Roads",
+      "Sanitation",
+      "Water Supply"
+    ],
+    "matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        11,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "critical": 9,
+    "critical_found": 9,
+    "errors": [
+      {
+        "text": "At this spot the sewer water covers the path.",
+        "language": "en",
+        "expected": "Sanitation",
+        "predicted": "Water Supply",
+        "priority": "NORMAL",
+        "expected_priority": "NORMAL",
+        "check": false
+      }
+    ]
+  },
+  "development": {
+    "total": 36,
+    "routing": 36,
+    "priority": 36,
+    "languages": {
+      "English": [
+        18,
+        18
+      ],
+      "Tamil": [
+        6,
+        6
+      ],
+      "Mixed": [
+        12,
+        12
+      ]
+    },
+    "macro_f1": 1.0,
+    "labels": [
+      "Electricity",
+      "Health",
+      "Police",
+      "Roads",
+      "Sanitation",
+      "Water Supply"
+    ],
+    "matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "critical": 3,
+    "critical_found": 3,
+    "errors": []
+  },
+  "fresh": {
+    "total": 30,
+    "routing": 27,
+    "priority": 30,
+    "languages": {
+      "English": [
+        4,
+        6
+      ],
+      "Tamil": [
+        5,
+        6
+      ],
+      "Mixed": [
+        6,
+        6
+      ],
+      "Hindi": [
+        6,
+        6
+      ],
+      "Telugu": [
+        6,
+        6
+      ]
+    },
+    "macro_f1": 0.9015,
+    "labels": [
+      "Electricity",
+      "Health",
+      "Police",
+      "Roads",
+      "Sanitation",
+      "Water Supply"
+    ],
+    "matrix": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "critical": 2,
+    "critical_found": 2,
+    "errors": [
+      {
+        "text": "The lane has sunk by a handspan at the junction.",
+        "language": "English",
+        "expected": "Roads",
+        "predicted": "Electricity",
+        "priority": "NORMAL",
+        "expected_priority": "NORMAL",
+        "check": true
+      },
+      {
+        "text": "Bags disappear from the racks at our station every Friday.",
+        "language": "English",
+        "expected": "Police",
+        "predicted": "Health",
+        "priority": "NORMAL",
+        "expected_priority": "NORMAL",
+        "check": true
+      },
+      {
+        "text": "கால்வாயில் அடைப்பு ஏற்பட்டுள்ளது.",
+        "language": "Tamil",
+        "expected": "Sanitation",
+        "predicted": "Electricity",
+        "priority": "NORMAL",
+        "expected_priority": "NORMAL",
+        "check": true
+      }
+    ]
+  },
+  "matching": {
+    "first": 36,
+    "false_match": 0,
+    "pairs": 36,
+    "lexical": 7,
+    "projection": 8,
+    "ranked": 34,
+    "before": 8,
+    "after": 34,
+    "errors": [
+      [
+        "C-0005",
+        "OPEN_CASE_REPEAT",
+        "NEEDS_LOCATION_CHECK"
+      ],
+      [
+        "C-0075",
+        "POSSIBLE_RECURRENCE",
+        "NEW_OR_UNCERTAIN"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+language,department,priority,text
+English,Water Supply,Normal,A fountain of clear water is coming out of a joint under the bridge.
+English,Roads,Normal,The lane has sunk by a handspan at the junction.
+English,Electricity,Critical,A loose cable is sparking above a bus shelter.
+English,Sanitation,High,Sewage is overflowing into the underpass.
+English,Health,Normal,The clinic has run out of insulin again.
+English,Police,Normal,Bags disappear from the racks at our station every Friday.
+Tamil,Water Supply,High,எங்கள் தெருவில் இன்று தண்ணீர் வரவில்லை.
+Tamil,Roads,Normal,இந்தச் சாலை முழுவதும் சிறிய பள்ளங்கள் உள்ளன.
+Tamil,Electricity,Normal,சந்தையின் தெருவிளக்கு இரவில் எரியவில்லை.
+Tamil,Sanitation,Normal,கால்வாயில் அடைப்பு ஏற்பட்டுள்ளது.
+Tamil,Health,Normal,பூங்காவில் கொசு அதிகம்.
+Tamil,Police,Normal,கடைவீதியில் காவல் ரோந்து அதிகரிக்க வேண்டும்.
+Mixed,Water Supply,Normal,Water meter pakkathula continuous ah thanni poguthu.
+Mixed,Roads,Normal,பள்ளி main road la oru periya crack.
+Mixed,Electricity,Critical,நேற்று முதல் junction la live wire hanging.
+Mixed,Sanitation,Normal,Market gate pakkam குப்பை bags neraya irukku.
+Mixed,Health,Normal,Clinic la babies ku vaccine kedaikala.
+Mixed,Police,Normal,Bus stand la wallet thiruttu in the crowd.
+Hindi,Water Supply,High,दो दिन से नल में पानी नहीं है।
+Hindi,Roads,Normal,बाजार के मोड़ पर सड़क टूट गई है।
+Hindi,Electricity,Normal,बिजली बार बार चली जाती है।
+Hindi,Sanitation,Normal,यहाँ कचरा कई दिनों से पड़ा है।
+Hindi,Health,Normal,मोहल्ले में मच्छर बहुत बढ़ गए हैं।
+Hindi,Police,Normal,आज दुकान में चोरी हो गई।
+Telugu,Water Supply,High,మా ఇంటికి నీరు రావడం లేదు.
+Telugu,Roads,Normal,బడి దగ్గర రోడ్డు పాడైంది.
+Telugu,Electricity,Normal,మా వీధిలో విద్యుత్ తరచూ పోతుంది.
+Telugu,Sanitation,Normal,బజారులో చెత్త పేరుకుపోయింది.
+Telugu,Health,Normal,పార్కు దగ్గర దోమలు పెరిగాయి.
+Telugu,Police,Normal,ఇంటి ముందు బండి దొంగతనం జరిగింది.
